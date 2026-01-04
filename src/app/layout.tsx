@@ -4,8 +4,6 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Nova Templates - Professional Website Templates",
-  description:
-    "Explore premium, production-ready templates built with Next.js and Tailwind CSS.",
 };
 
 export default function RootLayout({
