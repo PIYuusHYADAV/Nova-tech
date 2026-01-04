@@ -18,7 +18,9 @@ export function TemplateCard({ template }: TemplateCardProps) {
 
   return (
     <button
-      onClick={() => (window.location.href = `/template/${template.id}`)}
+      onClick={() =>
+        (window.location.href = `https://black-letter-blush.vercel.app/`)
+      }
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       className="group relative overflow-hidden rounded-lg border border-border bg-card p-6 text-left transition-all duration-300 hover:border-foreground/40 hover:shadow-lg active:scale-95"
